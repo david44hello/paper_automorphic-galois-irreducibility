@@ -1,0 +1,41 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import AutomorphicGaloisIrred
+import RegistrySolution
+
+#check @AutomorphicGaloisIrredTarget.automorphic_galois_irreducibility_core_engines
+#print axioms AutomorphicGaloisIrredTarget.automorphic_galois_irreducibility_core_engines
+
+#check @AutomorphicGaloisIrred.eq_3_1_complementary_exterior_and_rank4_no_line
+#print axioms AutomorphicGaloisIrred.eq_3_1_complementary_exterior_and_rank4_no_line
+
+#check @AutomorphicGaloisIrred.lem_4_1_and_eq_4_2_rank4_determinant_identities
+#print axioms AutomorphicGaloisIrred.lem_4_1_and_eq_4_2_rank4_determinant_identities
+
+#check @AutomorphicGaloisIrred.eq_4_4_kim_exterior_and_rank5_identities
+#print axioms AutomorphicGaloisIrred.eq_4_4_kim_exterior_and_rank5_identities
+
+#check @AutomorphicGaloisIrred.eq_7_3_e6_triple_cancellation_and_order_contradiction
+#print axioms AutomorphicGaloisIrred.eq_7_3_e6_triple_cancellation_and_order_contradiction
+
+#check @AutomorphicGaloisIrred.type_e6_levi_root_grading
+#print axioms AutomorphicGaloisIrred.type_e6_levi_root_grading
+
+#check @AutomorphicGaloisIrred.pfaffian4_det_congruence_and_cayley_formula
+#print axioms AutomorphicGaloisIrred.pfaffian4_det_congruence_and_cayley_formula
+
+#check @AutomorphicGaloisIrred.lem_6_1_pfaffian_ratio_galois_descent
+#print axioms AutomorphicGaloisIrred.lem_6_1_pfaffian_ratio_galois_descent
+
+#check @AutomorphicGaloisIrred.eq_6_7_two_plane_pfaffian_and_adjoint_square_root
+#print axioms AutomorphicGaloisIrred.eq_6_7_two_plane_pfaffian_and_adjoint_square_root
+
+#check @AutomorphicGaloisIrred.eq_6_2_sym4_closed_and_so5_cayley_square_class
+#print axioms AutomorphicGaloisIrred.eq_6_2_sym4_closed_and_so5_cayley_square_class
+
+#check @AutomorphicGaloisIrred.five_square_form_two_square_classes
+#print axioms AutomorphicGaloisIrred.five_square_form_two_square_classes
+
+#check @AutomorphicGaloisIrred.kummer_split_prime_and_eq_6_6_density_zero
+#print axioms AutomorphicGaloisIrred.kummer_split_prime_and_eq_6_6_density_zero

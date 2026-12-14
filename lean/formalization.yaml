@@ -1,0 +1,175 @@
+version: v0.4
+project:
+  name: Virtual-multiset order-at-1 obstructions, type-E6 Levi grading, 4x4 Pfaffian-Cayley Galois descent, SO5 five-square obstruction, and Kummer cycle-product counting for automorphic Galois irreducibility
+  description: >-
+    The compared statement uses only Mathlib definitions, zero custom
+    definitions, zero custom interface structures, and zero custom axioms, and
+    its proof uses zero custom axioms and imports only Mathlib together with
+    the unconditional AutomorphicGaloisIrred proof modules (VirtualMultisets,
+    TypeE6Levi, PfaffianObstruction, SO5QuadraticEngine, and KummerDensity,
+    backed by Core, with zero conditional interfaces). Lean proves five
+    unconditional mathematical engines of Sections 3-7 of Rank-3 Automorphic
+    Galois Representations Are Irreducible, Breaking the Rank-4 and Rank-5
+    Barrier: (1) virtual-multiset representation-ring identities and order-at-1
+    contradictions in ranks 3-5 and type E6 (Sections 3.1, 4.1-4.2, 5.2-5.3,
+    7.2; Lemma 4.1, Eqs. (3.1), (4.1), (4.2), (4.4), (5.3), (5.4), (7.3));
+    (2) complete 36-positive-root type-E6 root datum spanning L_H and its
+    deleted-node-3 Levi grading 36 = 11 + 20 + 5 matching wedge^2(g^v) tensor
+    h^v and wedge^4(g^v) tensor (det h)^(-1) (Section 7.1, Lemma 7.1);
+    (3) explicit 4x4 Pfaffian determinant and congruence covariance, orthogonal
+    Cayley transform skew-symmetry and rational ratio Eq. (6.3), Lemma 6.1
+    Galois descent of Pfaffian ratios, and Eq. (6.7) two-plane adjoint-trace
+    square root (Sections 6.2 and 6.5); (4) Sym^4(SL_2) closed polynomial
+    exclusion with rational SO_4 witness (Eq. (6.2)), SO_5 Cayley square-class
+    identity (Eq. (6.4)), and Lemma 6.2 five-variable diagonal quadratic-form
+    square-class obstruction over characteristic-zero fields (Sections 6.1-6.2);
+    and (5) Kummer completely-split union bound (Lemma 6.3), exact Eq. (6.6)
+    cycle-product sign-matrix count 2^((|Omega| - 1) N), and uniform
+    permutation union bound (Sections 6.3-6.4). External automorphic,
+    Galois-theoretic, Langlands-Shahidi, and modularity inputs from the
+    literature (Sections 2 and 8, used to assemble Theorems A-D from these
+    engines) remain outside the comparison.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.NT, math.RT]
+  msc2020: [11F80, 11F70, 11R39, 11F46, 20G05]
+sources:
+- title: "Rank-3 Automorphic Galois Representations Are Irreducible, Breaking the Rank-4 and Rank-5 Barrier"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25184754
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25184754
+  relationship: formalizes
+  note: >-
+    Public v1.02 TeX (main commit 16b6e6500ec84228c3789d107a93152a5101b343,
+    goel_automorphic_galois_irreducibility_v1.02.tex), Sections 3-7 (lines
+    354-930): Lemmas 4.1, 6.1, 6.2, 6.3, 7.1 and Eqs. (3.1), (4.1), (4.2),
+    (4.4), (5.3), (5.4), (6.2), (6.3), (6.4), (6.6), (6.7), (7.3).
+- title: "Weak abelian direct summands and irreducibility of Galois representations"
+  authors: [Gebhard Böckle, Chun-Yin Hui]
+  id: 10.1007/s00208-025-03252-0
+  type: paper
+  location: https://doi.org/10.1007/s00208-025-03252-0
+  relationship: background
+  note: Rank-3 irreducibility over totally real fields without polarization.
+- title: "Corrigendum to: Irreducibility of automorphic Galois representations of GL(n), n at most 5"
+  authors: [Frank Calegari, Toby Gee]
+  id: 10.5802/aif.3081
+  type: paper
+  location: https://doi.org/10.5802/aif.3081
+  relationship: background
+  note: Erratum identifying the rank-4 symplectic and rank-5 GO_5 irreducibility barrier.
+- title: "Potential automorphy and change of weight"
+  authors: [Thomas Barnet-Lamb, Toby Gee, David Geraghty, Richard Taylor]
+  id: 10.4007/annals.2014.179.2.3
+  type: paper
+  location: https://doi.org/10.4007/annals.2014.179.2.3
+  relationship: background
+  note: Potential automorphy and polarized density-one irreducibility framework.
+- title: "Functoriality for the exterior square of GL₄ and the symmetric fourth of GL₂"
+  authors: [Henry Kim]
+  id: 10.1090/S0894-0347-02-00410-1
+  type: paper
+  location: https://doi.org/10.1090/S0894-0347-02-00410-1
+  relationship: background
+  note: Exterior-square functoriality from GL_4 to GL_6 used in Section 4.2.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+  kernel_replay_script: scripts/kernel_replay.sh
+summary:
+  title: Virtual-multiset order-at-1 obstructions, type-E6 Levi grading, 4x4 Pfaffian-Cayley Galois descent, SO5 five-square obstruction, and Kummer cycle-product counting
+  abstract: >-
+    Lean proves all five unconditional pure-Mathlib mathematical engines of
+    Sections 3-7 of Rank-3 Automorphic Galois Representations Are Irreducible,
+    Breaking the Rank-4 and Rank-5 Barrier: virtual-multiset representation-ring
+    identities and order-at-1 contradictions in ranks 3-5 and type E6, the
+    complete 36-positive-root type-E6 root datum and 11 + 20 + 5 Levi grading,
+    4x4 Pfaffian-Cayley Galois descent and two-plane adjoint-trace square root,
+    Sym^4(SL_2) exclusion with SO_5 Cayley square-class and five-square
+    quadratic-form obstruction, and Kummer split-prime union bound with exact
+    Eq. (6.6) cycle-product counting 2^((|Omega| - 1) N), using zero custom
+    definitions and zero custom axioms.
+status:
+  completeness: partial
+  scope: >-
+    AutomorphicGaloisIrredTarget.automorphic_galois_irreducibility_core_engines
+    alone is compared. Zero custom definitions, zero custom interface
+    structures, and zero custom axioms are used. RegistryChallenge imports only
+    Mathlib and contains one intentional comparison placeholder.
+    RegistrySolution imports Mathlib together with the unconditional modules
+    AutomorphicGaloisIrred.VirtualMultisets, AutomorphicGaloisIrred.TypeE6Levi,
+    AutomorphicGaloisIrred.PfaffianObstruction,
+    AutomorphicGaloisIrred.SO5QuadraticEngine, and
+    AutomorphicGaloisIrred.KummerDensity (backed by AutomorphicGaloisIrred.Core),
+    with zero open proofs and zero custom axioms.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction Google Gemini authored, proved, and packaged
+      the standalone AutomorphicGaloisIrredTarget formalization and its
+      unconditional AutomorphicGaloisIrred proof modules. Separate Google Gemini
+      sessions independently reviewed the statement, scope, and package and
+      verified the proofs. No human review is claimed.
+fidelity:
+  divergences: >-
+    The formalization establishes all five unconditional pure-Mathlib engines
+    of Sections 3-7 (Lemmas 4.1, 6.1, 6.2, 6.3, 7.1 and Eqs. (3.1), (4.1),
+    (4.2), (4.4), (5.3), (5.4), (6.2), (6.3), (6.4), (6.6), (6.7), (7.3))
+    verbatim with zero custom definitions. External automorphic, Galois-theoretic,
+    Langlands-Shahidi, and modularity results from the literature (Sections 2
+    and 8, used to assemble Theorems A-D from these engines) remain outside the
+    comparison.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Independent sessions checked all five parts of
+    AutomorphicGaloisIrredTarget.automorphic_galois_irreducibility_core_engines
+    and verified exact scope and printed numbering against public v1.02.
+alignment:
+  namespace: AutomorphicGaloisIrredTarget
+  statements:
+  - source: >-
+      (1) Virtual-multiset representation-ring identities and order-at-1
+      contradictions in ranks 3-5 and type E6 (Sections 3.1, 4.1-4.2, 5.2-5.3,
+      7.2; Lemma 4.1, Eqs. (3.1), (4.1), (4.2), (4.4), (5.3), (5.4), (7.3)).
+      (2) Complete 36-positive-root type-E6 root datum spanning L_H and
+      deleted-node-3 Levi grading 36 = 11 + 20 + 5 (Section 7.1, Lemma 7.1).
+      (3) 4x4 Pfaffian determinant and congruence covariance, orthogonal Cayley
+      transform skew-symmetry and rational ratio Eq. (6.3), Lemma 6.1 Galois
+      descent of Pfaffian ratios, and Eq. (6.7) two-plane adjoint-trace square
+      root (Sections 6.2 and 6.5). (4) Sym^4(SL_2) closed polynomial exclusion
+      with rational SO_4 witness (Eq. (6.2)), SO_5 Cayley square-class identity
+      (Eq. (6.4)), and Lemma 6.2 five-variable diagonal quadratic-form
+      square-class obstruction over characteristic-zero fields (Sections
+      6.1-6.2). (5) Kummer completely-split union bound (Lemma 6.3), exact
+      Eq. (6.6) cycle-product sign-matrix count 2^((|Omega| - 1) N), and
+      uniform permutation union bound (Sections 6.3-6.4).
+    lean: AutomorphicGaloisIrredTarget.automorphic_galois_irreducibility_core_engines
+    module: RegistryChallenge
+    status: proved
