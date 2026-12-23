@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 16:01:25 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `58c11b1ee55c2b766338ad73e63094a36f68be357caa2e1dea6f8b7af1b3d462`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 16:01:24 UTC** (signed by DigiCert, serial `0xD3FB6FA54B487F65CB6794943D105B29`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC** (block hash `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `58c11b1ee55c2b766338ad73e63094a36f68be357caa2e1dea6f8b7af1b3d462`) at **`2026-12-23 16:01:24 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `automorphic_galois_irreducibility_v3_frozen.pdf.tsr` certifies `automorphic_galois_irreducibility_v3_frozen.pdf` (SHA-256 `9faef657ba71b70dde6171d7bac408ca6abebc34a14d963c8d58e21a5cd5a057`) at **`2026-12-23 16:01:24 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `58c11b1ee55c2b766338ad73e63094a36f68be357caa2e1dea6f8b7af1b3d462`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `automorphic_galois_irreducibility_v3_frozen.pdf.ots` certifies `automorphic_galois_irreducibility_v3_frozen.pdf` (SHA-256 `9faef657ba71b70dde6171d7bac408ca6abebc34a14d963c8d58e21a5cd5a057`) — **Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `58c11b1ee55c2b766338ad73e63094a36f68be357caa2e1dea6f8b7af1b3d462`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
+- **OpenTimestamps (`.ots`):** `automorphic_galois_irreducibility_v3_frozen.pdf.ots` certifies `automorphic_galois_irreducibility_v3_frozen.pdf` (SHA-256 `9faef657ba71b70dde6171d7bac408ca6abebc34a14d963c8d58e21a5cd5a057`) — **Confirmed in Bitcoin block #981326 at `2026-12-23 16:18:15 UTC`** (block `00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://zenodo.org/records/25571702
